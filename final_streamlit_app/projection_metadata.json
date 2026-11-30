@@ -1,0 +1,32 @@
+{
+  "method": "Analytical continuation of the fixed full-history Non-Crossing Shared Curvature quantile curves",
+  "source": "regression_bands.csv, exported from existing notebook model",
+  "frozen_data_end": "2026-11-01",
+  "projection_end": "2027-11-01",
+  "launch_date": "2015-07-30",
+  "time_basis": "x = ln(days_since_launch) - center",
+  "center": 7.334590856539727,
+  "log10_price_formula": "a + b*x + shared_c*x^2",
+  "coefficients": {
+    "Q1": [
+      2.0261297745096423,
+      1.142775178299209,
+      0.0959748333267452
+    ],
+    "Q10": [
+      2.162617741974541,
+      1.1544065445058467,
+      0.09597483332674477
+    ],
+    "Q25": [
+      2.3214164307715603,
+      1.1496081231672413,
+      0.09597483332674343
+    ]
+  },
+  "verification": {
+    "max_reconstruction_relative_error": 4.914513240805718e-12,
+    "no_crossings_on_horizon": true
+  },
+  "critical_caveat": "Not a calibrated price forecast; fixed historical quantile curve extrapolation; no actual future prices."
+}

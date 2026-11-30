@@ -1,0 +1,17 @@
+period,sampling,horizon_days,zone,count,median_pct
+historical_2018_2024,daily,180,Inom Q1–Q25,638,57.75
+historical_2018_2024,daily,180,Över Q25,1541,2.61
+historical_2018_2024,daily,365,Inom Q1–Q25,638,54.54
+historical_2018_2024,daily,365,Över Q25,1356,11.43
+historical_2018_2024,monthly,180,Inom Q1–Q25,22,74.95
+historical_2018_2024,monthly,180,Över Q25,51,-0.71
+historical_2018_2024,monthly,365,Inom Q1–Q25,22,56.79
+historical_2018_2024,monthly,365,Över Q25,45,2.67
+final_2025_2026,daily,180,Inom Q1–Q25,278,-10.01
+final_2025_2026,daily,180,Över Q25,79,-52.71
+final_2025_2026,daily,365,Inom Q1–Q25,187,-29.14
+final_2025_2026,daily,365,Över Q25,79,-42.55
+final_2025_2026,monthly,180,Inom Q1–Q25,9,18.64
+final_2025_2026,monthly,180,Över Q25,3,-53.37
+final_2025_2026,monthly,365,Inom Q1–Q25,6,-24.20
+final_2025_2026,monthly,365,Över Q25,3,-37.68
